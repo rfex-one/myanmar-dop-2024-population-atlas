@@ -1,0 +1,14 @@
+# Local OS & build caches
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+node_modules/
+target/
+.gradle/
+.kotlin/
+build/
+.env
+*.jks
+*.keystore
+*.pem
