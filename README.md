@@ -1,5 +1,7 @@
 # Myanmar Census 2024 Interactive Population Atlas (`myanmar-dop-2024-population-atlas`)
 
+**Live Online Interactive Atlas (Browse & Branded Exports):** https://pop.rfex.app/ · **Commercial Population Maps:** https://rfgeomaps.com/population-maps.html
+
 Independent interactive demographic atlas by **[RFGeoMaps](https://rfgeomaps.com/population-maps.html)** calibrated to published **Department of Population (`dop.gov.mm`) 2024 Myanmar Population and Housing Census** administrative totals (**`51,316,756`**) across **`15` States & Regions**, **`126` Districts**, **`331` Townships**, and **`14,204` MIMU Wards & Village Tracts**.
 
 > **Official Source & Independent Modeling Notice:** Reconciled to published DOP 2024 administrative figures (`dop.gov.mm`) and MIMU PCodes (`https://themimu.info/`). Gridded spatial layers are independently modeled by RFGeoMaps (not an official government-issued raster and without government endorsement) and represent the **2024 pre-EQ2025 census baseline**. See [`ATTRIBUTION.md`](./ATTRIBUTION.md) for full licensing and attribution requirements.
