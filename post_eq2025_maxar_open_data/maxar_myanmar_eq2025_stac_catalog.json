@@ -1,0 +1,29 @@
+{
+  "schema_version": "rfgeomaps.humanitarian_stac_ref.v1",
+  "event_name": "28 March 2025 M7.7 Myanmar (Sagaing Fault) Earthquake",
+  "event_collection_id": "Earthquake-Myanmar-March-2025",
+  "license": "CC-BY-NC-4.0",
+  "commercial_use_allowed": false,
+  "segregation_policy": "Strictly Non-Commercial humanitarian, academic, NGO, and UN/MIMU reference only. Never merge into CC BY 4.0 community packs or commercial RFGeoMaps/RFeX products.",
+  "upstream_catalog": {
+    "provider": "opengeos/maxar-open-data",
+    "repository_url": "https://github.com/opengeos/maxar-open-data",
+    "catalog_license": "MIT",
+    "geojson_footprint_url": "https://raw.githubusercontent.com/opengeos/maxar-open-data/master/datasets/Earthquake-Myanmar-March-2025.geojson",
+    "geojson_union_url": "https://raw.githubusercontent.com/opengeos/maxar-open-data/master/datasets/Earthquake-Myanmar-March-2025_union.geojson",
+    "tsv_catalog_url": "https://raw.githubusercontent.com/opengeos/maxar-open-data/master/datasets/Earthquake-Myanmar-March-2025.tsv"
+  },
+  "upstream_imagery": {
+    "provider": "Maxar Open Data Program",
+    "license": "CC-BY-NC-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "aws_open_data_bucket": "s3://maxar-opendata",
+    "aws_registry_url": "https://registry.opendata.aws/maxar-open-data/",
+    "affected_focus_corridors": [
+      "Sagaing Region",
+      "Mandalay Region",
+      "Nay Pyi Taw Union Territory",
+      "Bago / Kyaukse / Meiktila Corridor"
+    ]
+  }
+}

@@ -6,9 +6,13 @@ Independent static interactive demographic atlas calibrated to the official **De
 
 | Tier | Resolution & Format | Audience | License & Access |
 | :--- | :--- | :--- | :--- |
-| **1. Public Non-Commercial Atlas** | Interactive **10 m Browse-Only Layer**, **Branded 10 m Map Snapshots (`.png`)**, **A4 PDF Fact Sheets**, **16:9 Presentation Slides**, & State/Township Summary CSV | Citizens, Students, Media, Grant Reports | **`CC BY-NC 4.0`** (Instant Free Non-Commercial; zero raw GIS raster download) |
-| **2. Open Institutional Pack** | **`20 m` (2026) & `15 m` (2027)** reference population rasters + ward summary tables | Verified **NGOs, UN / MIMU, Government Ministries, Universities & Humanitarian Relief** | **`CC BY-NC 4.0`** (Free On Verified Request at `rfgeomaps.com/contact.html?access=institutional`) |
+| **1. Public Non-Commercial Atlas** | Interactive **10 m Browse-Only Layer**, **Branded 10 m Map Snapshots (`.png`)**, **A4 PDF Fact Sheets**, **16:9 Presentation Slides**, & State/Township Summary CSV *(plus direct pointer to free `20 m` 14-Class LULC & `15 m` Google GEM-15 Bare-Earth DTM in [`rfgeomaps-community-maps`](https://github.com/rfex-one/rfgeomaps-community-maps))* | Citizens, Students, Media, Grant Reports | **`CC BY-NC 4.0`** (Instant Free Non-Commercial; zero raw 10 m population raster download) |
+| **2. Open Institutional Pack** | **`20 m` (now) & `15 m` (GEM-15 aligned)** reference population rasters + **14-Class LULC + Bare-Earth DTM** + ward summary tables + **Post-EQ2025 Maxar Open Data STAC Reference** (`post_eq2025_maxar_open_data/`) | Verified **NGOs, UN / MIMU, Government Ministries, Universities & Humanitarian Relief** | **`CC BY-NC 4.0`** (Free On Verified Request at `rfgeomaps.com/contact.html?access=institutional`) |
 | **3. Commercial Telecom & Enterprise** | **`10 m` Nationwide, `5 m` (`60` Priority Cities / `9,021 km²`), `2 m` & `1 m` Full-Metro (`2,743 km²`)** integrated directly with **`11.95M` building footprints**, Day/Night mobility & 3D vertical floor splits | MNOs, TowerCos, Banks, Enterprise GIS | **Commercial Enterprise License** (`rfgeomaps.com/population-maps.html`) |
+
+## Post-EQ2025 Humanitarian Satellite Reference (`CC BY-NC 4.0`)
+
+See [`post_eq2025_maxar_open_data/`](./post_eq2025_maxar_open_data/README.md) for direct streaming catalog links to the **Maxar Open Data Program** (*Earthquake-Myanmar-March-2025*, `CC BY-NC 4.0`, cataloged via [`opengeos/maxar-open-data`](https://github.com/opengeos/maxar-open-data)). Kept strictly segregated inside this `CC BY-NC 4.0` non-commercial repository — never mixed into `CC BY 4.0` or commercial RFGeoMaps datasets.
 
 ## Verification
 ```bash
